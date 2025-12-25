@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antalya Antik Kentler Rehberi</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; line-height: 1.8; color: #2c3e50; background-color: #f4f7f6; scroll-behavior: smooth; }
+        header { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1527838832702-585f23df82a7?q=80&w=1800&auto=format&fit=crop'); background-size: cover; background-position: center; color: white; text-align: center; padding: 100px 20px; }
+        nav { background: #1a252f; padding: 15px; display: flex; justify-content: center; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 12px rgba(0,0,0,0.15); flex-wrap: wrap; }
+        nav a { color: white; margin: 5px 15px; text-decoration: none; font-weight: bold; text-transform: uppercase; font-size: 0.85em; transition: 0.3s; }
+        nav a:hover { color: #e67e22; }
+        .lang-switcher { margin-left: 20px; }
+        .lang-switcher button { background: #e67e22; color: white; border: none; padding: 8px 14px; margin: 2px; cursor: pointer; border-radius: 4px; font-weight: bold; transition: 0.3s; }
+        .container { max-width: 1100px; margin: 40px auto; padding: 20px; }
+        .city-section { background: white; margin-bottom: 60px; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid #eee; }
+        .hero-image { width: 100%; height: 450px; object-fit: cover; border-bottom: 5px solid #e67e22; }
+        .content { padding: 40px; }
+        .history-box { background: #fffcf9; padding: 25px; border-radius: 12px; border: 1px solid #ffeada; text-align: justify; }
+        .history-box h2 { color: #d35400; margin-top: 0; border-bottom: 2px solid #e67e22; padding-bottom: 10px; display: inline-block; }
+        
+        /* 2 Resimli Galeri Düzeni */
+        .photo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-top: 30px; }
+        .photo-grid img { width: 100%; height: 300px; object-fit: cover; border-radius: 12px; transition: 0.3s; }
+        .photo-grid img:hover { transform: scale(1.02); }
+        
+        footer { background: #1a252f; color: white; text-align: center; padding: 30px; }
+        @media (max-width: 768px) { .hero-image { height: 300px; } .photo-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 data-key="header_title">Antalya'nın İncileri</h1>
+    <p data-key="header_sub">Tarihin İzinde Bir Akdeniz Yolculuğu</p>
+</header>
+
+<nav>
+    <a href="#perge">Perge</a>
+    <a href="#aspendos">Aspendos</a>
+    <a href="#side">Side</a>
+    <div class="lang-switcher">
+        <button onclick="changeLanguage('tr')">TR</button>
+        <button onclick="changeLanguage('en')">EN</button>
+        <button onclick="changeLanguage('de')">DE</button>
+        <button onclick="changeLanguage('ru')">RU</button>
+    </div>
+</nav>
+
+<div class="container">
+    <section id="perge" class="city-section">
+        <img src="https://www.gezire.com/wp-content/uploads/2024/07/perge-antik-kenti.jpg" class="hero-image">
+        <div class="content">
+            <div class="history-box">
+                <h2 data-key="perge_title">Perge Antik Kenti</h2>
+                <p data-key="perge_desc"></p>
+            </div>
+            <div class="photo-grid">
+                <img src="https://antalyacityzone.com/images/Haberler/608fbc5e11a5d.jpg">
+                <img src="https://avatars.mds.yandex.net/get-altay/16105135/2a0000019833e999e08eae98f1999338fcce/L_height">
+            </div>
+        </div>
+    </section>
+
+    <section id="aspendos" class="city-section">
+        <img src="https://alanyapostasicomtr.teimg.com/alanyapostasi-com-tr/uploads/2025/03/1920x626-aspendos-antik-kenti-ve-oren-yeri.jpg" class="hero-image">
+        <div class="content">
+            <div class="history-box">
+                <h2 data-key="aspendos_title">Aspendos Antik Kenti</h2>
+                <p data-key="aspendos_desc"></p>
+            </div>
+            <div class="photo-grid">
+                <img src="https://image.milimaj.com/i/milliyet/75/869x477/5f6d9bc255428012ec5d7b49.jpg">
+                <img src="https://www.aa.com.tr/uploads/userFiles/caec1b32-8257-4f58-87b0-6657c62b92b3/New%20folder%20(4)%2Faspendos1.jpg">
+            </div>
+        </div>
+    </section>
+
+    <section id="side" class="city-section">
+        <img src="https://s3.turistikrota.com/yerler/side-antik-kenti-gezilecek-yerler-423393.jpg" class="hero-image">
+        <div class="content">
+            <div class="history-box">
+                <h2 data-key="side_title">Side Antik Kenti</h2>
+                <p data-key="side_desc"></p>
+            </div>
+            <div class="photo-grid">
+                <img src="https://antalyacityzone.com/images/Haberler/5e941f62d6483.jpg">
+                <img src="https://yoldaolmak.com/wp-content/uploads/2022/08/Side-Antik-Tiyatrosu.jpg">
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer><p data-key="footer">© 2025 Antalya Antik Rehberi</p></footer>
+
+<script>
+const translations = {
+    tr: {
+        header_title: "Antalya'nın İncileri",
+        header_sub: "Tarihin İzinde Bir Akdeniz Yolculuğu",
+        perge_title: "Perge Antik Kenti",
+        perge_desc: "Perge Antik Kenti Antalya’nın Aksu ilçesinde yer alır. Hitit döneminde varlığını sürdürdüğüne inanılan ve \"Parha\" diye bilinen kent, Roma döneminde Anadolu'nun en düzenli kentlerinden biri olmuştur. Mimarisi ve mermer heykeltıraşlığı ile ünlü olan antik kentte yapılan kazılarda ortaya çıkarılan heykeller, Antalya Müzesi'ni en önemli heykel müzelerinden biri haline getirmiştir. Perge, Roma döneminde ise mimarinin zirvesine ulaşmış muazzam bir şehirdir. Kentin planı, antik dünyanın en düzenli yerleşimlerinden biridir. Şehrin ortasından geçen su kanalları, buraya 'Su Şehri' unvanını kazandırmıştır. Helenistik kuleler, anıtsal çeşmeler (Nymphaeum) ve 12.000 kişilik stadyumu ile Perge, sadece bir yerleşim değil, aynı zamanda matematikçi Apollonius'un yetiştiği bir bilim merkezidir. Perge Hristiyanlık için de önemlidir. Aziz Paul, Perge'ye misyonerlik seyahatleri sırasında Aksu Nehri üzerinden varmıştır. İncil'de yazılı olmasından dolayı şehir ve akarsu Hristiyanlığın kutsal mekanlarından kabul edilmektedir.",
+        aspendos_title: "Aspendos Antik Kenti",
+        aspendos_desc: "Aspendos Antik Kenti, sadece Anadolu’nun değil tüm Akdeniz dünyasının en iyi korunagelmiş Roma Dönemi tiyatrosuna sahip olmasıyla ünlüdür. Şehir, bölgenin en büyük nehirlerinden Köprüçay (Antik Eurymedon) yakınlarındaki bir tepenin düzlüğünde kurulmuştur. Tanrılara ve devrin imparatorlarına adanan yapı, Roma tiyatro mimarisinin ve yapım tekniğinin son çizgilerini sergiler. Devrinin görkemli yapılarından biri olan tiyatro, 15–20 bin kişi alabilmektedir. İmparator Marcus Aurelius döneminde (MS 161–180) Theodoros’un oğlu mimar Zenon tarafından inşa edilmiştir. Girişin iki yanında yer alan Grekçe ve Latince yazıtlardan Curtius Crispinus ve Curtius Auspicatus adlı şehrin zengini iki kardeş tarafından yaptırıldığı anlaşılmaktadır.",
+        side_title: "Side Antik Kenti",
+        side_desc: "Antik dönemde Pamfilya’nın en önemli liman kenti olan Side, Antalya’nın Manavgat ilçesinin yedi kilometre güneybatısında bulunan 350-400 metre genişliğinde bir yarımada üzerinde kurulmuştur. Kentin adı Luvi dilinde \"nar\" anlamına gelir. Side, MÖ 7. yüzyılda bir yerleşim merkezi olmuştur. MÖ 6. yüzyılda tüm Pamfilya ile birlikte Lidya Krallığı'nın egemenliğine girmiş; Lidya Krallığı’nın MÖ 547-546 yıllarında yıkılışından sonra ise Perslerin hâkimiyeti altına girmiştir. Bu devirde özgürlüğünü bir ölçüde koruyan kent, kendi adına sikke basmıştır. Büyük İskender’in Anadolu seferinde (MÖ 334) hiçbir direniş göstermeden kapılarını Makedonya kralına açan Side, daha sonraları İskender’in kurduğu büyük sikke basım merkezlerinden biri olmuştur. İskender’in ölümünden sonra Helenistik dönem krallıkları arasında sürekli el değiştiren Side, MÖ 3. yüzyılda, önce Ptolemaiosların, MÖ 215-189 yıllarında da Seleukosların egemenliği altına girmiştir. Seleukoslar Romalılara karşı açtığı savaşta yenik düşünce, MÖ 188 yılında yapılan Apameia Barışı'na göre Pamfilya ve bu arada Side de Bergama Krallığı’na verilmiştir. Buna karşın Side bir süre sonra yeniden bağımsızlığına kavuşmuş ve tarih içerisindeki en parlak devirlerinden birini yaşamıştır.",
+        footer: "© 2025 Antalya Antik Rehberi"
+    },
+    en: {
+        header_title: "Pearls of Antalya",
+        header_sub: "A Mediterranean Journey through History",
+        perge_title: "Ancient City of Perge",
+        perge_desc: "Located in Aksu, Perge (Parha) was one of the most organized Roman cities in Anatolia. Famous for its architecture and marble sculptures, findings from Perge made the Antalya Museum one of the world's leading sculpture museums. Known as the 'Water City' due to its central water canals, it features Hellenistic towers and a 12,000-seat stadium. It was also a scientific center where the mathematician Apollonius was educated. Perge holds great importance for Christianity as St. Paul visited the city during his missionary journeys.",
+        aspendos_title: "Ancient City of Aspendos",
+        aspendos_desc: "Aspendos is world-famous for having the best-preserved Roman theater in the entire Mediterranean. Built during the reign of Marcus Aurelius (161–180 AD) by the architect Zenon, the theater could hold 15,000 to 20,000 people. According to Greek and Latin inscriptions, it was funded by two wealthy brothers, Curtius Crispinus and Curtius Auspicatus. The city was strategically located near the Eurymedon (Köprüçay) river.",
+        side_title: "Ancient City of Side",
+        side_desc: "Side, meaning 'pomegranate' in the Luwian language, was the most important port city of Pamphylia. Established on a peninsula in the 7th century BC, it maintained its independence and minted its own coins even under Persian rule. After Alexander the Great, it became a major minting center. Despite shifting between Hellenistic kingdoms and the Kingdom of Pergamon, Side eventually regained its independence and experienced its most brilliant era.",
+        footer: "© 2025 Antalya Ancient Guide"
+    },
+    de: {
+        header_title: "Die Perlen von Antalya",
+        header_sub: "Eine Zeitreise durch die Geschichte",
+        perge_title: "Die antike Stadt Perge",
+        perge_desc: "Perge (Parha) im Bezirk Aksu war eine der am besten organisierten römischen Städte in Anatolien. Sie war berühmt für ihre Architektur und Marmorskulpturen, die heute das Archäologische Museum von Antalya prägen. Als 'Wasserstadt' bekannt, verfügte sie über Kanäle, die durch das Zentrum verliefen, und ein Stadion für 12.000 Zuschauer. Hier wirkte der Mathematiker Apollonius. Für das Christentum ist Perge bedeutend, da der Apostel Paulus die Stadt auf seinen Missionsreisen besuchte.",
+        aspendos_title: "Die antike Stadt Aspendos",
+        aspendos_desc: "Aspendos ist berühmt für das am besten erhaltene römische Theater der Welt. Es wurde unter Kaiser Mark Aurel (161–180 n. Chr.) vom Architekten Zenon erbaut und bot Platz für bis zu 20.000 Zuschauer. Griechische und lateinische Inschriften belegen, dass das Bauwerk von den Brüdern Curtius Crispinus und Curtius Auspicatus gestiftet wurde. Die Stadt lag am Fluss Eurymedon (heute Köprüçay), was ihren Reichtum sicherte.",
+        side_title: "Die antike Stadt Side",
+        side_desc: "Side bedeutet in der luwischen Sprache 'Granatapfel' und war die wichtigste Hafenstadt Pamphyliens. Gegründet im 7. Jahrhundert v. Chr. auf einer Halbinsel, behielt Side unter persischer Herrschaft seine Freiheit und prägte eigene Münzen. Nach der Eroberung durch Alexander den Großen wechselte die Stadt zwischen hellenistischen Reichen, erlangte jedoch später ihre Unabhängigkeit zurück und erlebte eine wirtschaftliche und kulturelle Blütezeit.",
+        footer: "© 2025 Antalya Antik-Führer"
+    },
+    ru: {
+        header_title: "Жемчужины Анталии",
+        header_sub: "Путешествие по следам истории",
+        perge_title: "Древний город Перге",
+        perge_desc: "Перге (Парха), расположенный в районе Аксу, был одним из самых благоустроенных городов римской Анатолии. Он славился своей архитектурой и школой скульптуры. Благодаря находкам из Перге, музей Анталии стал одним из крупнейших скульптурных музеев мира. Город известен как 'Город воды' из-за каналов, проходящих через его центр. Здесь родился великий математик Аполлоний. Также Перге является священным местом для христиан, так как его посещал апостол Павел во время своих миссий.",
+        aspendos_title: "Древний город Аспендос",
+        aspendos_desc: "Аспендос знаменит тем, что здесь находится наиболее сохранившийся римский театр во всем Средиземноморье. Построенный в эпоху императора Марка Аврелия (161–180 гг. н. э.) архитектором Зеноном, театр вмещал до 20 000 зрителей. Надписи на греческом и латинском языках гласят, что театр был подарен городу двумя богатыми братьями. Город располагался на реке Эвримедон (Кёпрючай), что способствовало его торговому величию.",
+        side_title: "Древний город Сиде",
+        side_desc: "Сиде, что на древнем лувийском языке означает 'гранат', был важнейшим портовым городом Памфилии. Основанный в VII веке до н. э. на полуострове, город сохранял автономию даже при персах и чеканил свою монету. После Александра Македонского Сиде стал крупным центром чеканки монет. Несмотря на переход под власть различных эллинистических царств, город в итоге вернул независимость и пережил период своего величайшего расцвета.",
+        footer: "© 2025 Путеводитель по Анталии"
+    }
+};
+
+function changeLanguage(lang) {
+    document.querySelectorAll('[data-key]').forEach(el => {
+        const key = el.getAttribute('data-key');
+        if (translations[lang] && translations[lang][key]) {
+            el.innerText = translations[lang][key];
+        }
+    });
+}
+
+window.onload = () => changeLanguage('tr');
+</script>
+</body>
+</html>
